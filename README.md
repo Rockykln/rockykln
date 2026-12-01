@@ -45,8 +45,8 @@ pub const PORTFOLIO: [Project; 6] = [
         install: None,
         home: "locsim.rockykln.com",
         state: State::InDevelopment,
-        stars: 37,
-        last_push: Days(2),
+        stars: 41,
+        last_push: Days(0),
     },
     Project {
         name: "Refrain",
@@ -67,7 +67,7 @@ pub const PORTFOLIO: [Project; 6] = [
         install: Some("yay -S podctl-bin"),
         home: "podctl.rockykln.com",
         state: State::Shipping("v0.5.1"),
-        stars: 12,
+        stars: 14,
         last_push: Days(0),
     },
     Project {
@@ -79,7 +79,7 @@ pub const PORTFOLIO: [Project; 6] = [
         home: "net.rockykln.com",
         state: State::Shipping("v0.1.1"),
         stars: 1,
-        last_push: Days(2),
+        last_push: Days(5),
     },
     Project {
         name: "mxagent",
@@ -90,7 +90,7 @@ pub const PORTFOLIO: [Project; 6] = [
         home: "mxagent.rockykln.com",
         state: State::Shipping("v1.0.1"),
         stars: 0,
-        last_push: Days(11),
+        last_push: Days(14),
     },
     Project {
         name: "clientctl",
@@ -101,7 +101,7 @@ pub const PORTFOLIO: [Project; 6] = [
         home: "clientctl.rockykln.com",
         state: State::OnHold("v0.1.1"),
         stars: 0,
-        last_push: Days(4),
+        last_push: Days(1),
     },
 ];
 // DATA:END
@@ -179,9 +179,9 @@ mod tests {
 ```
 
 <p align="center">
-  <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim — in development, 37 stars"></a>
+  <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim — in development, 41 stars"></a>
   <a href="https://refrain.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-refrain.svg" alt="Refrain — v0.6.0, 2 stars"></a>
-  <a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-podctl.svg" alt="podctl — v0.5.1, 12 stars"></a>
+  <a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-podctl.svg" alt="podctl — v0.5.1, 14 stars"></a>
   <a href="https://net.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-nettools.svg" alt="nettools — v0.1.1, 1 star"></a>
   <a href="https://mxagent.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-mxagent.svg" alt="mxagent — v1.0.1, 0 stars"></a>
   <a href="https://clientctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-clientctl.svg" alt="clientctl — v0.1.1, 0 stars"></a>
