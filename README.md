@@ -47,7 +47,7 @@ pub const PORTFOLIO: [Project; 6] = [
         home: "locsim.rockykln.com",
         state: State::PublicBeta("1.0 (12)"),
         stars: 45,
-        last_push: Days(3),
+        last_push: Days(0),
     },
     Project {
         name: "Refrain",
