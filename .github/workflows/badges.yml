@@ -8,19 +8,40 @@ on:
     branches: [main]
     paths: ["README.md", "tools/**", ".github/workflows/badges.yml"]
 
-permissions:
-  contents: write
+permissions: {}
+
+concurrency:
+  group: badges
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # README.md on main, badges on output
     steps:
-      - uses: actions/checkout@v4
-      - name: Redraw badges and test the Rust block in README.md
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Write the live numbers into README.md
         env:
-          GH_TOKEN: ${{ secrets.CARDS_TOKEN || github.token }}
-          FALLBACK_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/readme_numbers.py
+
+      - name: Redraw badges and test the Rust block in README.md
         run: python3 tools/badges_update.py
+
+      - name: Commit README.md if a number changed
+        if: github.ref == 'refs/heads/main'
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Update project numbers" -- README.md
+          # Pushed with GITHUB_TOKEN, so this push does not start the workflow again.
+          git push -q origin HEAD:main || echo "::warning::main moved during this run, the next run updates README.md"
 
       - name: Publish to output branch
         run: |

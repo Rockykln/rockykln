@@ -29,6 +29,7 @@ pub struct Project {
 
 pub enum State {
     Shipping(&'static str),
+    PublicBeta(&'static str),
     InDevelopment,
     OnHold(&'static str),
 }
@@ -44,9 +45,9 @@ pub const PORTFOLIO: [Project; 6] = [
         built_with: &["Swift", "RemoteXPC", "DVT", "packet tunnel"],
         install: None,
         home: "locsim.rockykln.com",
-        state: State::InDevelopment,
-        stars: 41,
-        last_push: Days(0),
+        state: State::PublicBeta("1.0 (12)"),
+        stars: 45,
+        last_push: Days(3),
     },
     Project {
         name: "Refrain",
@@ -57,18 +58,18 @@ pub const PORTFOLIO: [Project; 6] = [
         home: "refrain.rockykln.com",
         state: State::Shipping("v0.6.0"),
         stars: 2,
-        last_push: Days(0),
+        last_push: Days(3),
     },
     Project {
         name: "podctl",
-        problem: "AirPods hide half their settings, and all of Linux",
+        problem: "on Linux, AirPods hide half their settings",
         answer: "speak the Apple Accessory Protocol over L2CAP, written from scratch",
         built_with: &["Rust", "L2CAP", "PipeWire", "BlueZ"],
         install: Some("yay -S podctl-bin"),
         home: "podctl.rockykln.com",
         state: State::Shipping("v0.5.1"),
         stars: 14,
-        last_push: Days(0),
+        last_push: Days(3),
     },
     Project {
         name: "nettools",
@@ -79,7 +80,7 @@ pub const PORTFOLIO: [Project; 6] = [
         home: "net.rockykln.com",
         state: State::Shipping("v0.1.1"),
         stars: 1,
-        last_push: Days(5),
+        last_push: Days(0),
     },
     Project {
         name: "mxagent",
@@ -87,10 +88,10 @@ pub const PORTFOLIO: [Project; 6] = [
         answer: "one encrypted Matrix room per agent, so I can answer from my phone",
         built_with: &["TypeScript", "Matrix E2EE", "MCP"],
         install: None,
-        home: "mxagent.rockykln.com",
+        home: "github.com/Rockykln/mxagent",
         state: State::Shipping("v1.0.1"),
         stars: 0,
-        last_push: Days(14),
+        last_push: Days(17),
     },
     Project {
         name: "clientctl",
@@ -101,7 +102,7 @@ pub const PORTFOLIO: [Project; 6] = [
         home: "clientctl.rockykln.com",
         state: State::OnHold("v0.1.1"),
         stars: 0,
-        last_push: Days(1),
+        last_push: Days(4),
     },
 ];
 // DATA:END
@@ -179,11 +180,11 @@ mod tests {
 ```
 
 <p align="center">
-  <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim — in development, 41 stars"></a>
+  <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim — public beta 1.0 (12), 45 stars"></a>
   <a href="https://refrain.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-refrain.svg" alt="Refrain — v0.6.0, 2 stars"></a>
   <a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-podctl.svg" alt="podctl — v0.5.1, 14 stars"></a>
   <a href="https://net.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-nettools.svg" alt="nettools — v0.1.1, 1 star"></a>
-  <a href="https://mxagent.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-mxagent.svg" alt="mxagent — v1.0.1, 0 stars"></a>
+  <a href="https://github.com/Rockykln/mxagent"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-mxagent.svg" alt="mxagent — v1.0.1, 0 stars"></a>
   <a href="https://clientctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-clientctl.svg" alt="clientctl — v0.1.1, 0 stars"></a>
   
   <a href="https://github.com/Rockykln/rockykln/actions"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-tests.svg" alt="profile tests: 5 passed"></a>
