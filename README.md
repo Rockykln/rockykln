@@ -45,9 +45,9 @@ pub const PORTFOLIO: [Project; 6] = [
         built_with: &["Swift", "RemoteXPC", "DVT", "packet tunnel"],
         install: None,
         home: "locsim.rockykln.com",
-        state: State::PublicBeta("1.0 (12)"),
-        stars: 53,
-        last_push: Days(3),
+        state: State::PublicBeta("1.0 (14)"),
+        stars: 54,
+        last_push: Days(0),
     },
     Project {
         name: "Refrain",
@@ -180,7 +180,7 @@ mod tests {
 ```
 
 <p align="center">
-  <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim — public beta 1.0 (12), 53 stars"></a>
+  <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim — public beta 1.0 (14), 54 stars"></a>
   <a href="https://refrain.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-refrain.svg" alt="Refrain — v0.6.0, 2 stars"></a>
   <a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-podctl.svg" alt="podctl — v0.5.1, 15 stars"></a>
   <a href="https://net.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-nettools.svg" alt="nettools — v0.1.1, 1 star"></a>
