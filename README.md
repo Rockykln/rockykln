@@ -46,8 +46,8 @@ pub const PORTFOLIO: [Project; 6] = [
         install: None,
         home: "locsim.rockykln.com",
         state: State::PublicBeta("1.0 (14)"),
-        stars: 55,
-        last_push: Days(1),
+        stars: 57,
+        last_push: Days(0),
     },
     Project {
         name: "Refrain",
@@ -58,7 +58,7 @@ pub const PORTFOLIO: [Project; 6] = [
         home: "refrain.rockykln.com",
         state: State::Shipping("v0.6.0"),
         stars: 2,
-        last_push: Days(1),
+        last_push: Days(0),
     },
     Project {
         name: "podctl",
@@ -69,7 +69,7 @@ pub const PORTFOLIO: [Project; 6] = [
         home: "podctl.rockykln.com",
         state: State::Shipping("v0.5.1"),
         stars: 15,
-        last_push: Days(1),
+        last_push: Days(0),
     },
     Project {
         name: "nettools",
@@ -180,7 +180,7 @@ mod tests {
 ```
 
 <p align="center">
-  <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim — public beta 1.0 (14), 55 stars"></a>
+  <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim — public beta 1.0 (14), 57 stars"></a>
   <a href="https://refrain.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-refrain.svg" alt="Refrain — v0.6.0, 2 stars"></a>
   <a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-podctl.svg" alt="podctl — v0.5.1, 15 stars"></a>
   <a href="https://net.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-nettools.svg" alt="nettools — v0.1.1, 1 star"></a>
