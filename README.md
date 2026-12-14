@@ -45,9 +45,9 @@ pub const PORTFOLIO: [Project; 6] = [
         built_with: &["Swift", "RemoteXPC", "DVT", "packet tunnel"],
         install: None,
         home: "locsim.rockykln.com",
-        state: State::PublicBeta("1.0 (14)"),
-        stars: 69,
-        last_push: Days(3),
+        state: State::PublicBeta("1.0 (16)"),
+        stars: 72,
+        last_push: Days(0),
     },
     Project {
         name: "Refrain",
@@ -79,7 +79,7 @@ pub const PORTFOLIO: [Project; 6] = [
         install: None,
         home: "net.rockykln.com",
         state: State::Shipping("v0.1.1"),
-        stars: 1,
+        stars: 0,
         last_push: Days(10),
     },
     Project {
@@ -180,10 +180,10 @@ mod tests {
 ```
 
 <p align="center">
-  <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim — public beta 1.0 (14), 69 stars"></a>
+  <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim — public beta 1.0 (16), 72 stars"></a>
   <a href="https://refrain.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-refrain.svg" alt="Refrain — v0.6.0, 2 stars"></a>
   <a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-podctl.svg" alt="podctl — v0.5.1, 16 stars"></a>
-  <a href="https://net.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-nettools.svg" alt="nettools — v0.1.1, 1 star"></a>
+  <a href="https://net.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-nettools.svg" alt="nettools — v0.1.1, 0 stars"></a>
   <a href="https://github.com/Rockykln/mxagent"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-mxagent.svg" alt="mxagent — v1.0.1, 0 stars"></a>
   <a href="https://clientctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-clientctl.svg" alt="clientctl — v0.1.1, 0 stars"></a>
   
