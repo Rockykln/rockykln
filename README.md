@@ -60,7 +60,7 @@
   <tr>
     <td width="76" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/badgemaxxer-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/badgemaxxer.svg" width="56" height="56" alt=""></picture></td>
     <td valign="top">
-      <a href="https://github.com/ItzMeShadow999/BadgeMaxxer"><b>BadgeMaxxer</b></a> · <b>Maintainer</b>, one of three<br>
+      <a href="https://github.com/ItzMeShadow999/BadgeMaxxer"><b>BadgeMaxxer</b></a> · Discord<br>
       A desktop tool for Discord's activity badges.<br>
       <a href="https://github.com/ItzMeShadow999/BadgeMaxxer"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-badgemaxxer.svg" alt="BadgeMaxxer: maintainer"></a>
     </td>
