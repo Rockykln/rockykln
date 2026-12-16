@@ -32,9 +32,9 @@ PROJECTS = {
     "podctl": ("podctl", "release", "#dea584", "rust"),
     "nettools": ("nettools", "release", "#3178C6", "typescript"),
     "mxagent": ("mxagent", "release", "#3178C6", "typescript"),
-    "clientctl": ("clientctl", "hold", "#3776AB", "python"),
 }
-# slug: (name, repository, role). A role shows up in front of the count, in its own colour.
+# slug: (name, repository, role). With a role the badge shows only the role, in its own colour,
+# and no count of pull requests.
 CONTRIB = {
     "cachyos-welcome": ("CachyOS Welcome", "CachyOS/CachyOS-Welcome", None),
     "equicord": ("Equicord", "Equicord/Equicord", None),
@@ -81,7 +81,9 @@ def fetch(token):
             version = released_build(token, slug, repo["defaultBranchRef"]["name"],
                                      [t["name"] for t in repo["refs"]["nodes"]])
         live["projects"][slug] = {"stars": repo["stargazerCount"], "version": version}
-    for slug, (_, repo, _) in CONTRIB.items():
+    for slug, (_, repo, role) in CONTRIB.items():
+        if role:
+            continue
         q = urllib.parse.quote(f"repo:{repo} author:{OWNER} is:pr is:merged")
         live["contrib"][slug] = {"merged": api(token, f"https://api.github.com/search/issues?q={q}&per_page=1")["total_count"]}
     return live
@@ -114,10 +116,11 @@ def main():
         (args.out / f"badge-{slug}.svg").write_text(badges.badge(name, message, color, icons, logo))
         print(f"{slug}: {message}", file=sys.stderr)
     for slug, (name, _, role) in CONTRIB.items():
-        merged = live["contrib"][slug]["merged"]
-        message = f"{merged} pull request{'' if merged == 1 else 's'} merged"
         if role:
-            message = f"{role} · {message}"
+            message = role
+        else:
+            merged = live["contrib"][slug]["merged"]
+            message = f"{merged} pull request{'' if merged == 1 else 's'} merged"
         (args.out / f"badge-{slug}.svg").write_text(
             badges.badge(name, message, ROLE_COLOR if role else CONTRIB_COLOR))
         print(f"{slug}: {message}", file=sys.stderr)
