@@ -58,7 +58,7 @@
 
 <table>
   <tr>
-    <td width="76" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/badgemaxxer-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/badgemaxxer.svg" width="56" height="56" alt=""></picture></td>
+    <td width="76" align="center" valign="top"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/badgemaxxer.png" width="56" height="56" alt=""></td>
     <td valign="top">
       <a href="https://github.com/ItzMeShadow999/BadgeMaxxer"><b>BadgeMaxxer</b></a> · Discord<br>
       A desktop tool for Discord's activity badges.<br>
@@ -66,15 +66,15 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/welcome-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/welcome.svg" width="56" height="56" alt=""></picture></td>
+    <td align="center" valign="top"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/welcome.png" width="56" height="56" alt=""></td>
     <td valign="top">
       <a href="https://github.com/CachyOS/CachyOS-Welcome"><b>CachyOS Welcome</b></a> · CachyOS<br>
-      German strings and small fixes in the welcome app of CachyOS.<br>
+      Fixes in the welcome app of CachyOS.<br>
       <a href="https://github.com/CachyOS/CachyOS-Welcome/pulls?q=author%3ARockykln"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-cachyos-welcome.svg" alt="CachyOS Welcome: merged pull requests"></a>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/equicord-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/equicord.svg" width="56" height="56" alt=""></picture></td>
+    <td align="center" valign="top"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/equicord.png" width="56" height="56" alt=""></td>
     <td valign="top">
       <a href="https://github.com/Equicord/Equicord"><b>Equicord</b></a> · Discord<br>
       Fixes for plugins in this Discord client mod based on Vencord.<br>
