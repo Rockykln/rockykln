@@ -1,5 +1,3 @@
-<h1 align="center">rockykln</h1>
-
 <p align="center">
   Small tools for Linux and the iPhone, mostly so my Apple things work on Linux.
 </p>
