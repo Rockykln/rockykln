@@ -26,8 +26,7 @@
     <td valign="top">
       <a href="https://refrain.rockykln.com"><b>Refrain</b></a> · Linux<br>
       Shows the song from Apple Music on Discord, with cover art.<br>
-      <a href="https://refrain.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-refrain.svg" alt="Refrain: version, stars"></a><br>
-      <code>yay -S refrain</code>
+      <a href="https://refrain.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-refrain.svg" alt="Refrain: version, stars"></a>
     </td>
   </tr>
   <tr>
@@ -35,8 +34,7 @@
     <td valign="top">
       <a href="https://podctl.rockykln.com"><b>podctl</b></a> · Linux<br>
       The AirPods settings Linux doesn't show, over Apple's own accessory protocol.<br>
-      <a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-podctl.svg" alt="podctl: version, stars"></a><br>
-      <code>yay -S podctl-bin</code>
+      <a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-podctl.svg" alt="podctl: version, stars"></a>
     </td>
   </tr>
   <tr>
