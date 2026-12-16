@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.rockykln.com"><b>rockykln.com</b></a> &nbsp;·&nbsp;
+  <a href="https://rockykln.com"><b>rockykln.com</b></a> &nbsp;·&nbsp;
   <a href="mailto:contact@rockykln.com">contact@rockykln.com</a>
 </p>
 
