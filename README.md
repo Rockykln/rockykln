@@ -15,33 +15,33 @@
   <tr>
     <td width="76" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/locsim-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/locsim.svg" width="56" height="56" alt=""></picture></td>
     <td valign="top">
-      <a href="https://locsim.rockykln.com"><b>LocSim</b></a> · iPhone<br>
+      <a href="https://github.com/Rockykln/locsim"><b>LocSim</b></a> · iPhone<br>
       Sets the iPhone's location without a Mac attached, from the phone itself.<br>
-      <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim: public beta, stars"></a>
+      <a href="https://github.com/Rockykln/locsim"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim: public beta, stars"></a>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/refrain.svg" width="56" height="56" alt=""></td>
     <td valign="top">
-      <a href="https://refrain.rockykln.com"><b>Refrain</b></a> · Linux<br>
+      <a href="https://github.com/Rockykln/refrain"><b>Refrain</b></a> · Linux<br>
       Shows the song from Apple Music on Discord, with cover art.<br>
-      <a href="https://refrain.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-refrain.svg" alt="Refrain: version, stars"></a>
+      <a href="https://github.com/Rockykln/refrain"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-refrain.svg" alt="Refrain: version, stars"></a>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/podctl.svg" width="56" height="56" alt=""></td>
     <td valign="top">
-      <a href="https://podctl.rockykln.com"><b>podctl</b></a> · Linux<br>
+      <a href="https://github.com/Rockykln/podctl"><b>podctl</b></a> · Linux<br>
       The AirPods settings Linux doesn't show, over Apple's own accessory protocol.<br>
-      <a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-podctl.svg" alt="podctl: version, stars"></a>
+      <a href="https://github.com/Rockykln/podctl"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-podctl.svg" alt="podctl: version, stars"></a>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/nettools.svg" width="56" height="56" alt=""></td>
     <td valign="top">
-      <a href="https://net.rockykln.com"><b>nettools</b></a> · Web and iPhone<br>
+      <a href="https://github.com/Rockykln/nettools"><b>nettools</b></a> · Web and iPhone<br>
       DNS and network lookups without ads, shareable by link, with an API.<br>
-      <a href="https://net.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-nettools.svg" alt="nettools: version, stars"></a>
+      <a href="https://github.com/Rockykln/nettools"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-nettools.svg" alt="nettools: version, stars"></a>
     </td>
   </tr>
   <tr>
