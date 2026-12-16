@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Classic flat README badges, rendered here instead of fetched from a badge service."""
 
+import base64
 import re
 from pathlib import Path
 
@@ -52,3 +53,31 @@ def badge(label, message, color, icon_dir=None, logo=None):
                    f'<text {fit} y="14">{text}</text>')
     out.append("</g></svg>")
     return "".join(out)
+
+
+def button(text, color, icon_dir, logo):
+    """A one-part badge for a link: logo and text on the brand colour. The logo is a one-path
+    SVG (drawn white) or a small PNG (embedded as it is)."""
+    svg, png = Path(icon_dir) / f"{logo}.svg", Path(icon_dir) / f"{logo}.png"
+    if svg.exists():
+        d = re.search(r'<path d="([^"]+)"', svg.read_text()).group(1)
+        mark = (f'<g transform="translate({PAD} 3) scale({LOGO / 24:.4f})">'
+                f'<path fill="#fff" d="{d}"/></g>')
+    else:
+        data = base64.b64encode(png.read_bytes()).decode()
+        mark = f'<image x="{PAD}" y="3" width="{LOGO}" height="{LOGO}" href="data:image/png;base64,{data}"/>'
+    tx = PAD + LOGO + 4
+    w = round(tx + width(text) + PAD)
+    return "".join([
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{H}" role="img" aria-label="{text}">',
+        f'<title>{text}</title>',
+        '<linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/>'
+        '<stop offset="1" stop-opacity=".1"/></linearGradient>',
+        f'<clipPath id="r"><rect width="{w}" height="{H}" rx="3" fill="#fff"/></clipPath>',
+        f'<g clip-path="url(#r)"><rect width="{w}" height="{H}" fill="{color}"/>'
+        f'<rect width="{w}" height="{H}" fill="url(#s)"/></g>',
+        mark,
+        '<g fill="#fff" text-anchor="start" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11">',
+        f'<text x="{tx}" y="15" textLength="{w - tx - PAD}" lengthAdjust="spacing" fill="#010101" fill-opacity=".3">{text}</text>',
+        f'<text x="{tx}" y="14" textLength="{w - tx - PAD}" lengthAdjust="spacing">{text}</text>',
+        "</g></svg>"])

@@ -41,6 +41,13 @@ CONTRIB = {
     "badgemaxxer": ("BadgeMaxxer", "ItzMeShadow999/BadgeMaxxer", "maintainer"),
 }
 CONTRIB_COLOR = "#2ea44f"
+# Static link buttons: slug: (text, colour, logo in assets/icons)
+LINKS = {
+    "kofi": ("Ko-fi", "#FF6433", "kofi"),
+    "paypal": ("PayPal", "#002991", "paypal"),
+    "sparkedhost": ("Hosting by SparkedHost", "#3d444d", "sparkedhost"),
+    "instantgaming": ("Games from Instant Gaming", "#3d444d", "instantgaming"),
+}
 ROLE_COLOR = "#8250df"
 
 
@@ -124,7 +131,9 @@ def main():
         (args.out / f"badge-{slug}.svg").write_text(
             badges.badge(name, message, ROLE_COLOR if role else CONTRIB_COLOR))
         print(f"{slug}: {message}", file=sys.stderr)
-    print(f"{len(PROJECTS) + len(CONTRIB)} badges written to {args.out}")
+    for slug, (text, color, logo) in LINKS.items():
+        (args.out / f"link-{slug}.svg").write_text(badges.button(text, color, icons, logo))
+    print(f"{len(PROJECTS) + len(CONTRIB) + len(LINKS)} badges written to {args.out}")
 
 
 if __name__ == "__main__":

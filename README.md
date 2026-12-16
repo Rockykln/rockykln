@@ -1,8 +1,7 @@
 <h1 align="center">rockykln</h1>
 
 <p align="center">
-  Small tools for Linux and the iPhone, mostly so my Apple things work on Linux.<br>
-  One annoyance per tool. No ads, no accounts, no tracking.
+  Small tools for Linux and the iPhone, mostly so my Apple things work on Linux.
 </p>
 
 <p align="center">
@@ -14,7 +13,7 @@
 
 <table>
   <tr>
-    <td width="76" align="center" valign="top"><a href="https://locsim.rockykln.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/locsim-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/locsim.svg" width="56" height="56" alt=""></picture></a></td>
+    <td width="76" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/locsim-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/locsim.svg" width="56" height="56" alt=""></picture></td>
     <td valign="top">
       <a href="https://locsim.rockykln.com"><b>LocSim</b></a> · iPhone<br>
       Sets the iPhone's location without a Mac attached, from the phone itself.<br>
@@ -22,7 +21,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="https://refrain.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/refrain.svg" width="56" height="56" alt=""></a></td>
+    <td align="center" valign="top"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/refrain.svg" width="56" height="56" alt=""></td>
     <td valign="top">
       <a href="https://refrain.rockykln.com"><b>Refrain</b></a> · Linux<br>
       Shows the song from Apple Music on Discord, with cover art.<br>
@@ -30,7 +29,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/podctl.svg" width="56" height="56" alt=""></a></td>
+    <td align="center" valign="top"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/podctl.svg" width="56" height="56" alt=""></td>
     <td valign="top">
       <a href="https://podctl.rockykln.com"><b>podctl</b></a> · Linux<br>
       The AirPods settings Linux doesn't show, over Apple's own accessory protocol.<br>
@@ -38,15 +37,15 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="https://net.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/nettools.svg" width="56" height="56" alt=""></a></td>
+    <td align="center" valign="top"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/nettools.svg" width="56" height="56" alt=""></td>
     <td valign="top">
-      <a href="https://net.rockykln.com"><b>nettools</b></a> · Web<br>
+      <a href="https://net.rockykln.com"><b>nettools</b></a> · Web and iPhone<br>
       DNS and network lookups without ads, shareable by link, with an API.<br>
       <a href="https://net.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-nettools.svg" alt="nettools: version, stars"></a>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="https://github.com/Rockykln/mxagent"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/mxagent.svg" width="56" height="56" alt=""></a></td>
+    <td align="center" valign="top"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/mxagent.svg" width="56" height="56" alt=""></td>
     <td valign="top">
       <a href="https://github.com/Rockykln/mxagent"><b>mxagent</b></a> · Linux<br>
       Answer long-running agents from the phone: one encrypted Matrix room per agent.<br>
@@ -59,7 +58,7 @@
 
 <table>
   <tr>
-    <td width="76" align="center" valign="top"><a href="https://github.com/ItzMeShadow999/BadgeMaxxer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/badgemaxxer-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/badgemaxxer.svg" width="56" height="56" alt=""></picture></a></td>
+    <td width="76" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/badgemaxxer-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/badgemaxxer.svg" width="56" height="56" alt=""></picture></td>
     <td valign="top">
       <a href="https://github.com/ItzMeShadow999/BadgeMaxxer"><b>BadgeMaxxer</b></a> · <b>Maintainer</b>, one of three<br>
       A desktop tool for Discord's activity badges.<br>
@@ -67,7 +66,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="https://github.com/CachyOS/CachyOS-Welcome"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/welcome-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/welcome.svg" width="56" height="56" alt=""></picture></a></td>
+    <td align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/welcome-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/welcome.svg" width="56" height="56" alt=""></picture></td>
     <td valign="top">
       <a href="https://github.com/CachyOS/CachyOS-Welcome"><b>CachyOS Welcome</b></a> · CachyOS<br>
       German strings and small fixes in the welcome app of CachyOS.<br>
@@ -75,7 +74,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="https://github.com/Equicord/Equicord"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/equicord-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/equicord.svg" width="56" height="56" alt=""></picture></a></td>
+    <td align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/equicord-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/equicord.svg" width="56" height="56" alt=""></picture></td>
     <td valign="top">
       <a href="https://github.com/Equicord/Equicord"><b>Equicord</b></a> · Discord<br>
       Fixes for plugins in this Discord client mod based on Vencord.<br>
@@ -86,6 +85,8 @@
 
 ## Support
 
-If one of the tools saves you time: [Ko-fi](https://ko-fi.com/rockykln) · [PayPal](https://www.paypal.me/kln28)
+If one of the tools saves you time:
 
-<sub>Hosting by [SparkedHost](https://billing.sparkedhost.com/aff.php?aff=2321) · games from [Instant Gaming](https://www.instant-gaming.com/?igr=rockykln)</sub>
+<a href="https://ko-fi.com/rockykln"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/link-kofi.svg" alt="Ko-fi"></a>&nbsp;<a href="https://www.paypal.me/kln28"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/link-paypal.svg" alt="PayPal"></a>
+
+<a href="https://billing.sparkedhost.com/aff.php?aff=2321"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/link-sparkedhost.svg" alt="Hosting by SparkedHost"></a>&nbsp;<a href="https://www.instant-gaming.com/?igr=rockykln"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/link-instantgaming.svg" alt="Games from Instant Gaming"></a>
