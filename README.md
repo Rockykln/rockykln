@@ -1,195 +1,99 @@
-```rust
-//! github.com/Rockykln
-
-pub struct Developer {
-    pub handle: &'static str,
-    pub place: &'static str,
-    pub rule: &'static str,
-    pub learning: &'static [&'static str],
-}
-
-pub const ME: Developer = Developer {
-    handle: "rockykln",
-    place: "Germany",
-    rule: "one tool, one annoyance, finished",
-    learning: &["kernel modules", "DRM", "V4L2"],
-};
-
-pub struct Project {
-    pub name: &'static str,
-    pub problem: &'static str,
-    pub answer: &'static str,
-    pub built_with: &'static [&'static str],
-    pub install: Option<&'static str>,
-    pub home: &'static str,
-    pub state: State,
-    pub stars: u32,
-    pub last_push: Days,
-}
-
-pub enum State {
-    Shipping(&'static str),
-    PublicBeta(&'static str),
-    InDevelopment,
-    OnHold(&'static str),
-}
-
-pub struct Days(pub u32);
-
-// DATA:BEGIN
-pub const PORTFOLIO: [Project; 6] = [
-    Project {
-        name: "LocSim",
-        problem: "an iPhone cannot pretend to be elsewhere without a Mac attached",
-        answer: "ask the phone's own developer services, from the phone",
-        built_with: &["Swift", "RemoteXPC", "DVT", "packet tunnel"],
-        install: None,
-        home: "locsim.rockykln.com",
-        state: State::PublicBeta("1.0 (16)"),
-        stars: 73,
-        last_push: Days(1),
-    },
-    Project {
-        name: "Refrain",
-        problem: "Apple Music has no Linux app, so Discord never sees the song",
-        answer: "read the browser or a phone over Bluetooth, post it with cover art",
-        built_with: &["Python", "MPRIS", "Last.fm", "16 languages"],
-        install: Some("yay -S refrain"),
-        home: "refrain.rockykln.com",
-        state: State::Shipping("v0.6.0"),
-        stars: 2,
-        last_push: Days(2),
-    },
-    Project {
-        name: "podctl",
-        problem: "on Linux, AirPods hide half their settings",
-        answer: "speak the Apple Accessory Protocol over L2CAP, written from scratch",
-        built_with: &["Rust", "L2CAP", "PipeWire", "BlueZ"],
-        install: Some("yay -S podctl-bin"),
-        home: "podctl.rockykln.com",
-        state: State::Shipping("v0.5.1"),
-        stars: 16,
-        last_push: Days(2),
-    },
-    Project {
-        name: "nettools",
-        problem: "a DNS lookup online costs three ads and a cookie banner",
-        answer: "render on the server, share by link, open the same data as an API",
-        built_with: &["TypeScript", "Cloudflare Workers", "no JavaScript needed"],
-        install: None,
-        home: "net.rockykln.com",
-        state: State::Shipping("v0.1.1"),
-        stars: 0,
-        last_push: Days(12),
-    },
-    Project {
-        name: "mxagent",
-        problem: "agents that run for an hour ask their questions while I am away from the desk",
-        answer: "one encrypted Matrix room per agent, so I can answer from my phone",
-        built_with: &["TypeScript", "Matrix E2EE", "MCP"],
-        install: None,
-        home: "github.com/Rockykln/mxagent",
-        state: State::Shipping("v1.0.1"),
-        stars: 0,
-        last_push: Days(6),
-    },
-    Project {
-        name: "clientctl",
-        problem: "a desktop is unreachable the moment you leave the desk",
-        answer: "drive apps, audio and displays from any browser, behind passkeys",
-        built_with: &["Python", "WebAuthn", "KDE Plasma 6"],
-        install: None,
-        home: "clientctl.rockykln.com",
-        state: State::OnHold("v0.1.1"),
-        stars: 0,
-        last_push: Days(16),
-    },
-];
-// DATA:END
-
-pub struct Platform {
-    pub name: &'static str,
-    pub since: u32,
-    pub services: &'static [(&'static str, &'static str)],
-    pub hosted_on: &'static str,
-}
-
-/// Not a project
-pub const KEY64: Platform = Platform {
-    name: "key64",
-    since: 2024,
-    services: &[
-        ("discord bot", "quests, music, moderation for my own server"),
-        ("dashboard", "one place to see and drive all of it"),
-        ("status page", "uptime of every service, public"),
-        ("cdn", "static files, hashed names, served from the edge"),
-    ],
-    hosted_on: "SparkedHost",
-};
-
-/// Links that pay me a little if you use them
-pub const AFFILIATES: [(&str, &str); 2] = [
-    ("SparkedHost", "billing.sparkedhost.com/aff.php?aff=2321"),
-    ("Instant Gaming", "instant-gaming.com/?igr=rockykln"),
-];
-
-impl Project {
-    pub fn is_alive(&self) -> bool {
-        self.last_push.0 < 90
-    }
-
-    pub fn tracks_users(&self) -> bool {
-        false // none of them do
-    }
-}
-
-#[cfg(test)]
-mod tests {
-    use super::*;
-
-    #[test]
-    fn every_project_names_the_annoyance_it_removes() {
-        assert!(PORTFOLIO.iter().all(|p| !p.problem.is_empty() && !p.answer.is_empty()));
-    }
-
-    #[test]
-    fn nothing_is_abandoned() {
-        assert!(PORTFOLIO.iter().all(Project::is_alive));
-    }
-
-    #[test]
-    fn the_platform_is_fully_staffed() {
-        assert_eq!(KEY64.services.len(), 4);
-    }
-
-    #[test]
-    fn affiliate_links_are_declared() {
-        assert!(AFFILIATES.iter().all(|(name, url)| !name.is_empty() && !url.is_empty()));
-    }
-
-    #[test]
-    fn no_ads_no_accounts_no_telemetry() {
-        assert_eq!(PORTFOLIO.iter().filter(|p| p.tracks_users()).count(), 0);
-    }
-}
-
-// $ cargo test
-// running 5 tests
-// .....
-// test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-```
+<h1 align="center">rockykln</h1>
 
 <p align="center">
-  <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim — public beta 1.0 (16), 73 stars"></a>
-  <a href="https://refrain.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-refrain.svg" alt="Refrain — v0.6.0, 2 stars"></a>
-  <a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-podctl.svg" alt="podctl — v0.5.1, 16 stars"></a>
-  <a href="https://net.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-nettools.svg" alt="nettools — v0.1.1, 0 stars"></a>
-  <a href="https://github.com/Rockykln/mxagent"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-mxagent.svg" alt="mxagent — v1.0.1, 0 stars"></a>
-  <a href="https://clientctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-clientctl.svg" alt="clientctl — v0.1.1, 0 stars"></a>
-  
-  <a href="https://github.com/Rockykln/rockykln/actions"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-tests.svg" alt="profile tests: 5 passed"></a>
+  Small tools for Linux and the iPhone, mostly so my Apple things work on Linux.<br>
+  One annoyance per tool. No ads, no accounts, no tracking.
 </p>
 
-[rockykln.com](https://www.rockykln.com) · [contact@rockykln.com](mailto:contact@rockykln.com)
+<p align="center">
+  <a href="https://www.rockykln.com"><b>rockykln.com</b></a> &nbsp;·&nbsp;
+  <a href="mailto:contact@rockykln.com">contact@rockykln.com</a>
+</p>
+
+## Projects
+
+<table>
+  <tr>
+    <td width="76" align="center"><a href="https://locsim.rockykln.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/locsim-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/locsim.svg" width="56" height="56" alt=""></picture></a></td>
+    <td>
+      <a href="https://locsim.rockykln.com"><b>LocSim</b></a> &nbsp;<sub>iPhone</sub><br>
+      Sets the iPhone's location without a Mac attached, from the phone itself.<br>
+      <a href="https://locsim.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-locsim.svg" alt="LocSim: public beta, stars"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://refrain.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/refrain.svg" width="56" height="56" alt=""></a></td>
+    <td>
+      <a href="https://refrain.rockykln.com"><b>Refrain</b></a> &nbsp;<sub>Linux</sub><br>
+      Shows the song from Apple Music on Discord, with cover art.<br>
+      <a href="https://refrain.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-refrain.svg" alt="Refrain: version, stars"></a> &nbsp;<code>yay -S refrain</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/podctl.svg" width="56" height="56" alt=""></a></td>
+    <td>
+      <a href="https://podctl.rockykln.com"><b>podctl</b></a> &nbsp;<sub>Linux</sub><br>
+      The AirPods settings Linux doesn't show, over Apple's own accessory protocol.<br>
+      <a href="https://podctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-podctl.svg" alt="podctl: version, stars"></a> &nbsp;<code>yay -S podctl-bin</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://net.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/nettools.svg" width="56" height="56" alt=""></a></td>
+    <td>
+      <a href="https://net.rockykln.com"><b>nettools</b></a> &nbsp;<sub>Web</sub><br>
+      DNS and network lookups without ads, shareable by link, with an API.<br>
+      <a href="https://net.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-nettools.svg" alt="nettools: version, stars"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Rockykln/mxagent"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/mxagent.svg" width="56" height="56" alt=""></a></td>
+    <td>
+      <a href="https://github.com/Rockykln/mxagent"><b>mxagent</b></a> &nbsp;<sub>Linux</sub><br>
+      Answer long-running agents from the phone: one encrypted Matrix room per agent.<br>
+      <a href="https://github.com/Rockykln/mxagent"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-mxagent.svg" alt="mxagent: version, stars"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://clientctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/clientctl.svg" width="56" height="56" alt=""></a></td>
+    <td>
+      <a href="https://clientctl.rockykln.com"><b>clientctl</b></a> &nbsp;<sub>Web · on hold</sub><br>
+      Apps, audio and displays of a desktop, from any browser, behind passkeys.<br>
+      <a href="https://clientctl.rockykln.com"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-clientctl.svg" alt="clientctl: on hold, stars"></a>
+    </td>
+  </tr>
+</table>
+
+## Contributing to
+
+<table>
+  <tr>
+    <td width="76" align="center"><a href="https://github.com/ItzMeShadow999/BadgeMaxxer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/badgemaxxer-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/badgemaxxer.svg" width="56" height="56" alt=""></picture></a></td>
+    <td>
+      <a href="https://github.com/ItzMeShadow999/BadgeMaxxer"><b>BadgeMaxxer</b></a> &nbsp;<sub><b>Maintainer</b>, one of three</sub><br>
+      A desktop tool for Discord's activity badges.<br>
+      <a href="https://github.com/ItzMeShadow999/BadgeMaxxer/pulls?q=author%3ARockykln"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-badgemaxxer.svg" alt="BadgeMaxxer: maintainer, merged pull requests"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/CachyOS/CachyOS-Welcome"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/welcome-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/welcome.svg" width="56" height="56" alt=""></picture></a></td>
+    <td>
+      <a href="https://github.com/CachyOS/CachyOS-Welcome"><b>CachyOS Welcome</b></a> &nbsp;<sub>CachyOS</sub><br>
+      German strings and small fixes in the welcome app of CachyOS.<br>
+      <a href="https://github.com/CachyOS/CachyOS-Welcome/pulls?q=author%3ARockykln"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-cachyos-welcome.svg" alt="CachyOS Welcome: merged pull requests"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Equicord/Equicord"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/equicord-dark.svg"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/main/assets/projects/equicord.svg" width="56" height="56" alt=""></picture></a></td>
+    <td>
+      <a href="https://github.com/Equicord/Equicord"><b>Equicord</b></a> &nbsp;<sub>Discord</sub><br>
+      Fixes for plugins in this Discord client mod based on Vencord.<br>
+      <a href="https://github.com/Equicord/Equicord/pulls?q=author%3ARockykln"><img src="https://raw.githubusercontent.com/Rockykln/rockykln/output/badge-equicord.svg" alt="Equicord: merged pull requests"></a>
+    </td>
+  </tr>
+</table>
+
+## Support
+
+If one of the tools saves you time: [Ko-fi](https://ko-fi.com/rockykln) · [PayPal](https://www.paypal.me/kln28)
 
 <sub>Hosting by [SparkedHost](https://billing.sparkedhost.com/aff.php?aff=2321) · games from [Instant Gaming](https://www.instant-gaming.com/?igr=rockykln)</sub>

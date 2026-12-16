@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><clipPath id="rc"><rect width="1024" height="1024" rx="230.4"/></clipPath><g clip-path="url(#rc)">
+<defs>
+<linearGradient id="bg" x1="0.15" y1="0.05" x2="0.85" y2="0.95"><stop offset="0" stop-color="#FFB340"/><stop offset="0.55" stop-color="#FF7A1F"/><stop offset="1" stop-color="#EE4A0E"/></linearGradient>
+<radialGradient id="shine" cx="0.28" cy="0.18" r="0.75"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/><stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#7A1E00" stop-opacity="0"/><stop offset="1" stop-color="#7A1E00" stop-opacity="0.14"/></linearGradient>
+<clipPath id="clip"><path d="M0,0 H1024 V1024 H0 Z"/></clipPath>
+<filter id="drop" x="-10%" y="-10%" width="120%" height="125%"><feFlood flood-color="#000000" flood-opacity="0.26" result="c"/><feComposite in="c" in2="SourceAlpha" operator="in" result="s"/><feGaussianBlur in="s" stdDeviation="16.4" result="b"/><feOffset in="b" dy="12.3" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glyphshadow" x="-20%" y="-20%" width="140%" height="145%"><feFlood flood-color="#8A2300" flood-opacity="0.3" result="c"/><feComposite in="c" in2="SourceAlpha" operator="in" result="s"/><feGaussianBlur in="s" stdDeviation="12.3" result="b"/><feOffset in="b" dy="10.2" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g><path d="M0,0 H1024 V1024 H0 Z" fill="url(#bg)"/><path d="M0,0 H1024 V1024 H0 Z" fill="url(#shine)"/><path d="M0,0 H1024 V1024 H0 Z" fill="url(#shade)"/></g>
+<g filter="url(#glyphshadow)"><path d="M327.7,286.7 L327.7,737.3 M327.7,286.7 H522.2 A112.6,112.6 0 0 1 522.2,512.0 H327.7 M542.7,512.0 L696.3,737.3" fill="none" stroke="#FFFFFF" stroke-width="88.0" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g></svg>

@@ -52,13 +52,3 @@ def badge(label, message, color, icon_dir=None, logo=None):
                    f'<text {fit} y="14">{text}</text>')
     out.append("</g></svg>")
     return "".join(out)
-
-
-def write_all(out, projects, tests_ok, test_count, icon_dir=None):
-    out.mkdir(parents=True, exist_ok=True)
-    for slug, label, message, color, logo in projects:
-        (out / f"badge-{slug}.svg").write_text(badge(label, message, color, icon_dir, logo))
-    (out / "badge-tests.svg").write_text(
-        badge("profile tests", f"{test_count} passed" if tests_ok else "failing",
-              "#4c1" if tests_ok else "#e05d44", icon_dir, "githubactions"))
-    return len(projects) + 1
